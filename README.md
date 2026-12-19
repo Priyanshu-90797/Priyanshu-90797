@@ -17,7 +17,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/priyanshu khandelwal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="priyanshu khandelwal" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/priyanshu-khandelwal-7213122b1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="priyanshu khandelwal" height="30" width="40" /></a>
 <a href="https://instagram.com/its_priyanshu1912" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="its_priyanshu1912" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/@priyanshukhande6" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@priyanshukhande6" height="30" width="40" /></a>
 </p>
